@@ -1,0 +1,146 @@
+@font-face {
+    font-family: 'staticfont';
+    src: url(fonts/static/HankenGrotesk-Medium.ttf);
+}
+@font-face {
+    font-family: 'staticfontbold';
+    src: url(fonts/static/HankenGrotesk-Bold.ttf);
+}
+.page-container{
+    display: grid;
+    place-items: center;
+    background-color: rgb(213, 233, 250);
+  }
+.container{
+display: flex;
+margin-top: 150px;
+background-color: rgb(255, 255, 255);
+width: 600px;
+height: 600px;
+justify-content: flex-start;
+text-align: end;
+border-radius: 20px;
+}
+.container-t{
+    display: flex;
+    padding-left: 30px;
+    margin-top: 20px;
+    flex-direction: column;
+    gap : 15px;
+    }
+.summary
+{
+color: rgb(16, 16, 46);
+margin-right: 200px;
+font-family: 'staticfontbold';
+margin-top: 100px;
+padding-bottom:30px;
+}    
+.reaction-container,.memory-container,.verbal-container,.visual-container{
+    display: flex;
+    height: 30px;
+    width: 220px;
+    flex-direction: row;
+    border-radius: 10px;
+    padding: 10px;
+    padding-top: 17px;
+    
+}
+.reaction-container{
+    background-color: hsl(0, 69%, 74%);     
+    }
+.memory-container{
+     background-color: hsl(39, 75%, 78%);
+    }
+.verbal-container{
+    background-color: hsl(166, 66%, 78%);
+}
+.visual-container{
+   background-color: hsl(234, 66%, 76%);
+   
+}
+.reaction-img,.memory-img,.verbal-img,.visual-img{
+display: inline-block;
+width: 25px;
+height: 25px;
+padding-right: 10px;
+}
+.visual,.verbal,.memory,.reaction{
+display: inline-block;
+width: 40px;
+height: 25px;
+}
+    
+
+.pink-container{
+    display: flex;
+    background-color: rgb(92, 18, 211);
+    height: 600px;
+    width: 600px;
+    max-width: 300px;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+     flex-direction: column;    
+     gap: 15px;
+}
+.text
+{
+display: block;
+font-size: 26px;
+margin-bottom: 50px;
+font-family: 'staticfont';
+color: rgb(188, 183, 183);
+}
+.big-text
+{
+font-size: 36px ;
+color: white;
+font-family: 'staticfont';
+display: inline-block;
+font: bolder;
+
+}
+.small-text
+{
+font-size: 16px ;
+color: rgb(188, 183, 183);
+font-family: 'staticfont';
+display: inline-block
+}
+.great{
+    font-size: 26px ;
+    font-family: 'staticfont';
+    color: white;
+    display: inline-block;
+}
+.normal-text
+{
+    font-size: 16px ;
+    font-family: 'staticfont';
+    color: rgb(188, 183, 183);
+    justify-content: center;
+    display: inline-block;
+    padding: 20px;
+}
+.darkerpink-container{
+    background-color: rgba(63, 22, 212, 0.822);
+    width: 150px;
+    height: 150px;
+    border-radius: 100%;
+    margin-bottom: 125px;
+    display: flex;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.conti-button{
+border-radius: 16px;
+padding: 15px;
+width: 245px;
+background-color: rgb(22, 22, 42);
+color: white; 
+border: none;
+margin-top: 20px;
+}
